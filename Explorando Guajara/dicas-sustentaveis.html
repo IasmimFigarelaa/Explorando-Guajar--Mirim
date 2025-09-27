@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dicas Sustentáveis - Explorando Guajará-Mirim</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            padding-top: 0;
+        }
+
+        .dicas-section {
+            flex: 1; /* Faz o conteúdo empurrar o footer */
+            padding: 2rem 0;
+        }
+        
+        .navbar {
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .nav-link.active {
+            font-weight: bold;
+            color: #d1e7dd !important;
+        }
+        
+        .page-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .page-title {
+            color: #198754;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+        
+        .dica-card {
+            height: 100%;
+            transition: transform 0.3s ease;
+            border: 2px solid #198754;
+            border-radius: 8px;
+            background: white;
+        }
+        
+        .dica-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 12px rgba(25, 135, 84, 0.1);
+        }
+        
+        .dica-icon {
+            font-size: 2rem;
+            color: #198754;
+            margin-bottom: 0.8rem;
+        }
+        
+        .dica-lista {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            font-size: 0.9rem;
+        }
+        
+        .dica-lista li {
+            margin-bottom: 0.4rem;
+            padding-left: 1rem;
+            position: relative;
+        }
+        
+        .dica-lista li:before {
+            content: "•";
+            color: #198754;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        
+        .card-body {
+            padding: 1.2rem;
+        }
+        
+        .card-title {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.8rem;
+            color: #198754;
+            line-height: 1.3;
+        }
+        
+        .card-text {
+            font-size: 0.9rem;
+            line-height: 1.4;
+            margin-bottom: 1rem;
+            color: #555;
+        }
+        
+        @media (max-width: 768px) {
+            .dicas-section {
+                padding: 1.5rem 0;
+            }
+            
+            .page-title {
+                font-size: 1.8rem;
+            }
+            
+            .dica-icon {
+                font-size: 1.8rem;
+            }
+            
+            .card-body {
+                padding: 1rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .dica-card {
+                margin-bottom: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-leaf me-2"></i>Explorando Guajará-Mirim
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pontos-turisticos.html">Pontos Turísticos</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="dicas-sustentaveis.html">Dicas Sustentáveis</a></li>
+                    <li class="nav-item"><a class="nav-link" href="parcerias.html">Parcerias</a></li>
+                  
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Conteúdo Principal -->
+    <section class="dicas-section">
+        <div class="container">
+            <div class="page-header">
+                <h1 class="page-title">Dicas Sustentáveis</h1>
+                <p class="lead text-muted">Pequenas ações que fazem grande diferença na preservação de Guajará-Mirim</p>
+            </div>
+
+            <!-- 4 Cards Pequenos e Harmoniosos -->
+            <div class="row g-3">
+                <!-- Card 1 - Plogging -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card dica-card h-100">
+                        <div class="card-body">
+                            <div class="text-center dica-icon">
+                                <i class="fas fa-walking"></i>
+                            </div>
+                            <h6 class="card-title text-center">Plogging: Exercite-se e Limpe o Ambiente</h6>
+                            <p class="card-text">
+                                Combine sua caminhada ou corrida com a coleta de lixo. Leve uma sacola reaproveitável e luvas.
+                            </p>
+                            <ul class="dica-lista">
+                                <li>Escolha rotas com potencial de limpeza</li>
+                                <li>Separe os resíduos coletados</li>
+                                <li>Compartilhe sua experiência</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 - Compras -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card dica-card h-100">
+                        <div class="card-body">
+                            <div class="text-center dica-icon">
+                                <i class="fas fa-shopping-bag"></i>
+                            </div>
+                            <h6 class="card-title text-center">Compre Local e Sustentável</h6>
+                            <p class="card-text">
+                                Valorize o comércio local e produtos artesanais. Prefira estabelecimentos sustentáveis.
+                            </p>
+                            <ul class="dica-lista">
+                                <li>Prefira embalagens ecológicas</li>
+                                <li>Conheça os artesãos locais</li>
+                                <li>Evite produtos predatórios</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 - Água -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card dica-card h-100">
+                        <div class="card-body">
+                            <div class="text-center dica-icon">
+                                <i class="fas fa-tint"></i>
+                            </div>
+                            <h6 class="card-title text-center">Preserve os Recursos Hídricos</h6>
+                            <p class="card-text">
+                                Guajará-Mirim é rica em recursos hídricos. Ajude a preservar rios e lagos.
+                            </p>
+                            <ul class="dica-lista">
+                                <li>Não jogue lixo em rios</li>
+                                <li>Use protetor biodegradável</li>
+                                <li>Denuncie poluição hídrica</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 - Natureza -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card dica-card h-100">
+                        <div class="card-body">
+                            <div class="text-center dica-icon">
+                                <i class="fas fa-tree"></i>
+                            </div>
+                            <h6 class="card-title text-center">Respeite a Flora e Fauna</h6>
+                            <p class="card-text">
+                                Mantenha distância segura dos animais silvestres e não danifique a vegetação.
+                            </p>
+                            <ul class="dica-lista">
+                                <li>Não alimente animais</li>
+                                <li>Mantenha-se nas trilhas</li>
+                                <li>Não colete plantas</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Explorando Guajará-Mirim</h5>
+                    <p class="mb-0">Promovendo o turismo sustentável</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-1">&copy; 2024 Explorando Guajará-Mirim</p>
+                    <p class="mb-0">Projeto Acadêmico - UNINTER</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

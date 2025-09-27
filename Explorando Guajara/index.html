@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorando Guajará-Mirim - Turismo Sustentável</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <!-- CSS Customizado -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar - REMOVIDA A CLASSE fixed-top -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-leaf me-2"></i>Explorando Guajará-Mirim
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pontos-turisticos.html">Pontos Turísticos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="dicas-sustentaveis.html">Dicas Sustentáveis</a></li>
+                    <li class="nav-item"><a class="nav-link" href="parcerias.html">Parcerias</a></li>
+               
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section - REMOVIDO O MARGIN-BOTTOM -->
+    <section class="hero-section">
+        <div class="container-fluid px-0">
+            <div class="hero-image">
+                <div class="hero-overlay">
+                    <div class="container text-center text-white">
+                        <h1 class="display-4 fw-bold mb-4">Explorando Guajará-Mirim</h1>
+                        <p class="lead mb-4">Turismo Sustentável e Conscientização Ambiental</p>
+                        <a href="pontos-turisticos.html" class="btn btn-success btn-lg me-3">
+                            <i class="fas fa-map-marked-alt me-2"></i>Pontos Turísticos
+                        </a>
+                        <a href="dicas-sustentaveis.html" class="btn btn-outline-light btn-lg">
+                            <i class="fas fa-seedling me-2"></i>Dicas Sustentáveis
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ODS Section - ADICIONADA CLASSE PARA REDUZIR ESPAÇAMENTO -->
+    <section class="py-4 bg-light"> <!-- Alterado de py-5 para py-4 -->
+        <div class="container">
+            <div class="row text-center mb-4"> <!-- Alterado de mb-5 para mb-4 -->
+                <div class="col">
+                    <h2 class="text-success">Objetivos de Desenvolvimento Sustentável</h2>
+                    <p class="text-muted">Nosso projeto está alinhado com os ODS da ONU</p>
+                </div>
+            </div>
+            <div class="ods-container">
+                <div class="ods-item">
+                    <div class="ods-icon bg-success text-white rounded-circle">
+                        <i class="fas fa-city fa-2x"></i>
+                    </div>
+                    <p>Cidades Sustentáveis</p>
+                </div>
+                <div class="ods-item">
+                    <div class="ods-icon bg-success text-white rounded-circle">
+                        <i class="fas fa-recycle fa-2x"></i>
+                    </div>
+                    <p>Consumo Responsável</p>
+                </div>
+                <div class="ods-item">
+                    <div class="ods-icon bg-success text-white rounded-circle">
+                        <i class="fas fa-water fa-2x"></i>
+                    </div>
+                    <p>Vida na Água</p>
+                </div>
+                <div class="ods-item">
+                    <div class="ods-icon bg-success text-white rounded-circle">
+                        <i class="fas fa-tree fa-2x"></i>
+                    </div>
+                    <p>Vida Terrestre</p>
+                </div>
+                <div class="ods-item">
+                    <div class="ods-icon bg-success text-white rounded-circle">
+                        <i class="fas fa-handshake fa-2x"></i>
+                    </div>
+                    <p>Parcerias</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destaques - ADICIONADA CLASSE PARA REDUZIR ESPAÇAMENTO -->
+    <section class="py-4"> <!-- Alterado de py-5 para py-4 -->
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-success">
+                        <div class="card-body text-center">
+                            <i class="fas fa-map-marked-alt fa-3x text-success mb-3"></i>
+                            <h5 class="card-title">Mapa Interativo</h5>
+                            <p class="card-text">Descubra os pontos turísticos sustentáveis de Guajará-Mirim</p>
+                            <a href="mapa-interativo.html" class="btn btn-success">Explorar</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-success">
+                        <div class="card-body text-center">
+                            <i class="fas fa-seedling fa-3x text-success mb-3"></i>
+                            <h5 class="card-title">Dicas Verdes Complementares</h5>
+                            <p class="card-text">Aprenda práticas sustentáveis para sua visita</p>
+                            <a href="https://youtu.be/gBfNJP0Hbro?si=aWuwtzCW4YBjJar-" target="_blank" class="btn btn-success">Aprender</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-success">
+                        <div class="card-body text-center">
+                            <i class="fas fa-hands-helping fa-3x text-success mb-3"></i>
+                            <h5 class="card-title">Faça Parte</h5>
+                            <p class="card-text">Junte-se à nossa rede de turismo sustentável</p>
+                            <a href="faca-parte.html" class="btn btn-success">Participar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Explorando Guajará-Mirim</h5>
+                    <p>Promovendo o turismo sustentável e a conservação ambiental.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p>&copy; 2024 Explorando Guajará-Mirim. Todos os direitos reservados.</p>
+                    <p>Projeto Acadêmico - UNINTER</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

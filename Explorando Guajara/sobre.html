@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explorando Guajará-Mirim - Turismo Sustentável</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh; /* força ocupar toda a tela */
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8f9fa;
+    }
+
+    main {
+      flex-grow: 1; /* empurra o footer pro fim */
+    }
+
+    .navbar {
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .nav-link.active {
+      font-weight: bold;
+      color: #d1e7dd !important;
+    }
+
+    .carousel-item img {
+      width: 100%;
+      max-height: 400px; /* agora menor */
+      object-fit: cover;
+      object-position: center;
+      border-radius: 0;
+    }
+
+    /* Texto sobreposto no carrossel */
+    .carousel-caption {
+      background: rgba(0, 0, 0, 0.4);
+      padding: 0.8rem 1.5rem;
+      border-radius: 8px;
+    }
+
+    .carousel-caption h2 {
+      font-size: 1.8rem;
+      font-weight: 700;
+    }
+
+    .carousel-caption p {
+      font-size: 1rem;
+    }
+
+    .section-title {
+      color: #198754;
+      font-weight: 700;
+      margin: 2rem 0 1rem;
+      text-align: center;
+    }
+
+    .lead-text {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 2rem;
+      color: #6c757d;
+    }
+
+    footer {
+      margin-top: auto; /* garante que fique grudado embaixo */
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="fas fa-leaf me-2"></i>Explorando Guajará-Mirim
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="pontos-turisticos.html">Pontos Turísticos</a></li>
+          <li class="nav-item"><a class="nav-link" href="dicas-sustentaveis.html">Dicas Sustentáveis</a></li>
+          <li class="nav-item"><a class="nav-link" href="parcerias.html">Parcerias</a></li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Carrossel -->
+  <main>
+    <div id="carouselGuajara" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="images/museu.jpg" class="d-block w-100" alt="Museu">
+          <div class="carousel-caption d-none d-md-block">
+            <h2>Bem-vindo a Guajará-Mirim</h2>
+            <p>Descubra a beleza da natureza e o turismo sustentável</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/pakas.jpg" class="d-block w-100" alt="Hotel Pakaas">
+          <div class="carousel-caption d-none d-md-block">
+            <h2>Hotel Pakaas Palafitas Lodge</h2>
+            <p>Arquitetura sustentável no coração da Amazônia</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/lagoa azul.png" class="d-block w-100" alt="Celio">
+          <div class="carousel-caption d-none d-md-block">
+            <h2>Lagoa Azul</h2>
+            <p>Sua localização está em uma Fazenda de propriedade privada, sendo de difícil acesso e localização.</p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselGuajara" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselGuajara" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+    <!-- Texto de apresentação -->
+    <section class="container">
+      <h2 class="section-title">Turismo Sustentável em Guajará-Mirim</h2>
+      <p class="lead-text">
+        O projeto <strong>Explorando Guajará-Mirim</strong> tem como objetivo mapear os principais pontos turísticos da cidade,
+        destacando práticas de <em>turismo sustentável</em> e de <em>conservação ambiental</em>. 
+        Além de valorizar o patrimônio natural e cultural, buscamos incentivar visitantes e moradores
+        a adotarem hábitos conscientes que contribuam para o desenvolvimento sustentável da região.
+      </p>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="bg-dark text-white py-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <h5>Explorando Guajará-Mirim</h5>
+          <p>Promovendo o turismo sustentável e a conservação ambiental.</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <p>&copy; 2024 Explorando Guajará-Mirim. Todos os direitos reservados.</p>
+          <p>Projeto Acadêmico - UNINTER</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

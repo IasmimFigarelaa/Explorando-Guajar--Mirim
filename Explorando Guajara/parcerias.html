@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parcerias - Explorando Guajará-Mirim</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8f9fa;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    main {
+      flex: 1;
+      position: relative;
+      z-index: 1;
+    }
+
+    .navbar {
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .nav-link.active {
+      font-weight: bold;
+      color: #d1e7dd !important;
+    }
+
+    .section-title {
+      color: #198754;
+      font-weight: 700;
+      margin: 2rem 0 1rem;
+      text-align: center;
+    }
+
+    .partner-card {
+      border: 1px solid #198754;
+      border-radius: 8px;
+      padding: 1.5rem;
+      text-align: center;
+      background: #fff;
+      transition: transform 0.3s ease;
+      height: 100%;
+    }
+
+    .partner-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 12px rgba(25, 135, 84, 0.2);
+    }
+
+    /* Seção de Logos dos Parceiros */
+    .partners-section {
+      background: rgba(255, 255, 255, 0.95);
+      padding: 3rem 0;
+      margin: 2rem 0;
+      border-radius: 15px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .partner-logo {
+      width: 100%;
+      max-width: 140px;
+      height: 100px;
+      object-fit: contain;
+      transition: all 0.3s ease;
+      margin: 0 auto;
+      display: block;
+      border-radius: 10px;
+      padding: 15px;
+      background: white;
+      box-shadow: 0 2px 8px rgba(25, 135, 84, 0.2);
+      border: 2px solid #e9f5ee;
+    }
+
+    .partner-logo:hover {
+      transform: scale(1.1);
+      box-shadow: 0 6px 16px rgba(25, 135, 84, 0.3);
+      border-color: #198754;
+    }
+
+    .logo-container {
+      text-align: center;
+      padding: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .partner-name {
+      margin-top: 0.8rem;
+      font-weight: 600;
+      color: #198754;
+      font-size: 0.95rem;
+    }
+
+    /* Paleta de cores verde - tons variados mas harmoniosos */
+    .logo-prefeitura {
+      background: linear-gradient(135deg, #198754, #20c997);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      text-align: center;
+      line-height: 1.2;
+      font-size: 0.9rem;
+    }
+
+    .logo-icmbio {
+      background: linear-gradient(135deg, #146c43, #198754);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      text-align: center;
+      line-height: 1.2;
+      font-size: 0.9rem;
+    }
+
+    .logo-smma {
+      background: linear-gradient(135deg, #198754, #1aa86c);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      text-align: center;
+      line-height: 1.2;
+      font-size: 0.9rem;
+    }
+
+    .logo-ifro {
+      background: linear-gradient(135deg, #0f5132, #198754);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      text-align: center;
+      line-height: 1.2;
+      font-size: 0.9rem;
+    }
+
+    .logo-hope {
+      background: linear-gradient(135deg, #198754, #22b07d);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      text-align: center;
+      line-height: 1.2;
+      font-size: 0.9rem;
+    }
+
+    .logo-alianca {
+      background: linear-gradient(135deg, #157347, #198754);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      text-align: center;
+      line-height: 1.2;
+      font-size: 0.9rem;
+    }
+
+    .logo-vitoria {
+      background: linear-gradient(135deg, #198754, #1db981);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      text-align: center;
+      line-height: 1.2;
+      font-size: 0.9rem;
+    }
+
+    .logo-amatur {
+      background: linear-gradient(135deg, #12563a, #198754);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      text-align: center;
+      line-height: 1.2;
+      font-size: 1rem;
+    }
+
+    /* Efeito de folhas caindo */
+    .leaf {
+      position: absolute;
+      font-size: 24px;
+      color: #198754;
+      opacity: 0.3;
+      z-index: 0;
+      animation: fall linear infinite;
+      pointer-events: none;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(100vh) rotate(360deg);
+      }
+    }
+
+    /* Grid 4x2 para os parceiros */
+    .partners-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    /* Ajustes para responsividade */
+    @media (max-width: 992px) {
+      .partners-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .partners-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+      
+      .partner-logo {
+        max-width: 120px;
+        height: 90px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Efeito de folhas caindo -->
+  <div id="leaves-container"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="fas fa-leaf me-2"></i>Explorando Guajará-Mirim
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="pontos-turisticos.html">Pontos Turísticos</a></li>
+          <li class="nav-item"><a class="nav-link" href="dicas-sustentaveis.html">Dicas Sustentáveis</a></li>
+          <li class="nav-item"><a class="nav-link active" href="parcerias.html">Parcerias</a></li>
+          <li class="nav-item"><a class="nav-link" href="faca-parte.html">Faça Parte</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Conteúdo principal -->
+  <main class="container">
+    <h2 class="section-title">Nossas Parcerias</h2>
+    <p class="text-center text-muted mb-4">Trabalhamos lado a lado com instituições e organizações que acreditam no turismo sustentável.</p>
+
+    <div class="row g-4 mb-5">
+      <div class="col-md-4">
+        <div class="partner-card">
+          <i class="fas fa-university fa-2x text-success mb-3"></i>
+          <h5>Universidade Local</h5>
+          <p>Colabora em pesquisas e projetos para o desenvolvimento sustentável em Guajará-Mirim.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="partner-card">
+          <i class="fas fa-hotel fa-2x text-success mb-3"></i>
+          <h5>Hotéis Sustentáveis</h5>
+          <p>Oferecem hospedagem com práticas conscientes e ecológicas, apoiando a preservação da natureza.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="partner-card">
+          <i class="fas fa-hand-holding-heart fa-2x text-success mb-3"></i>
+          <h5>ONGs Ambientais</h5>
+          <p>Parceiros na conscientização e na preservação do patrimônio ambiental e cultural.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Seção de Logos dos Parceiros - ORGANIZADO 4x2 -->
+    <div class="partners-section">
+      <h3 class="section-title">Nossos Parceiros</h3>
+      
+      <div class="partners-grid">
+        <!-- Linha 1 -->
+        <div class="logo-container">
+          <div class="partner-logo logo-prefeitura">
+            Prefeitura<br>Guajará-Mirim
+          </div>
+          <div class="partner-name">Prefeitura Municipal</div>
+        </div>
+        
+        <div class="logo-container">
+          <div class="partner-logo logo-icmbio">
+            ICMBio<br>Chico Mendes
+          </div>
+          <div class="partner-name">ICMBio</div>
+        </div>
+        
+        <div class="logo-container">
+          <div class="partner-logo logo-smma">
+            SMMA<br>Meio Ambiente
+          </div>
+          <div class="partner-name">Secretaria Municipal</div>
+        </div>
+        
+        <div class="logo-container">
+          <div class="partner-logo logo-ifro">
+            IFRO<br>Rondônia
+          </div>
+          <div class="partner-name">Instituto Federal</div>
+        </div>
+        
+        <!-- Linha 2 -->
+        <div class="logo-container">
+          <div class="partner-logo logo-hope">
+            HOPE<br>Tecnologia
+          </div>
+          <div class="partner-name">Hope Tecnologia</div>
+        </div>
+        
+        <div class="logo-container">
+          <div class="partner-logo logo-alianca">
+            Aliança<br>Viagens
+          </div>
+          <div class="partner-name">Aliança Viagens</div>
+        </div>
+        
+        <div class="logo-container">
+          <div class="partner-logo logo-vitoria">
+            Vitória<br>Viagens
+          </div>
+          <div class="partner-name">Vitória Viagens</div>
+        </div>
+        
+        <div class="logo-container">
+          <div class="partner-logo logo-amatur">
+            AMATUR
+          </div>
+          <div class="partner-name">AMATUR</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="bg-dark text-white py-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <h5>Explorando Guajará-Mirim</h5>
+          <p>Promovendo o turismo sustentável e a conservação ambiental.</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <p>&copy; 2024 Explorando Guajará-Mirim. Todos os direitos reservados.</p>
+          <p>Projeto Acadêmico - UNINTER</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Criar efeito de folhas caindo
+    function createLeaves() {
+      const leavesContainer = document.getElementById('leaves-container');
+      const leafIcons = ['🍃', '🌿', '🍂', '🍁'];
+      
+      for (let i = 0; i < 15; i++) {
+        const leaf = document.createElement('div');
+        leaf.className = 'leaf';
+        leaf.innerHTML = leafIcons[Math.floor(Math.random() * leafIcons.length)];
+        
+        // Posição aleatória
+        leaf.style.left = Math.random() * 100 + 'vw';
+        leaf.style.top = '-50px';
+        
+        // Duração e delay aleatórios
+        const duration = 10 + Math.random() * 20;
+        const delay = Math.random() * 5;
+        
+        leaf.style.animationDuration = duration + 's';
+        leaf.style.animationDelay = delay + 's';
+        
+        leavesContainer.appendChild(leaf);
+      }
+    }
+
+    // Iniciar quando a página carregar
+    document.addEventListener('DOMContentLoaded', createLeaves);
+  </script>
+</body>
+</html>

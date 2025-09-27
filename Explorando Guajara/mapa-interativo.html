@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa Interativo - Explorando Guajará-Mirim</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        /* Corrige navbar sobrepondo conteúdo */
+        body {
+            padding-top: 50px;
+        }
+        
+        /* Navbar fixo */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1030;
+        }
+        
+        /* Mapa mais bonito */
+        .mapa-bonito {
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            border: 3px solid #198754;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .mapa-bonito:hover {
+            box-shadow: 0 12px 35px rgba(0,0,0,0.2);
+            transform: translateY(-2px);
+        }
+        
+        /* Botão maior */
+        .btn-ampliar {
+            padding: 12px 25px;
+            font-size: 1.1rem;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+        
+        /* Corrige rodapé */
+        footer .container {
+            padding-left: 15px;
+            padding-right: 15px;
+        }
+        
+        /* Título da página */
+        .page-title {
+            color: #198754;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        
+        /* Subtítulo */
+        .page-subtitle {
+            color: #6c757d;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-leaf me-2"></i>Explorando Guajará-Mirim
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="pontos-turisticos.html">Mapa Interativo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="dicas-sustentaveis.html">Dicas Sustentáveis</a></li>
+                    <li class="nav-item"><a class="nav-link" href="parcerias.html">Parcerias</a></li>
+ 
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Conteúdo original mantido -->
+    <section class="py-5" style="margin-top: 1px;">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col text-center">
+                    <h1 class="page-title">Mapa Interativo</h1>
+                    <p class="page-subtitle">Descubra os encantos sustentáveis de Guajará-Mirim</p>
+                </div>
+            </div>
+
+            <!-- Mapa melhorado -->
+            <div class="row">
+                <div class="col">
+                    <div class="mapa-bonito">
+                        <iframe 
+                            width="100%" 
+                            height="500" 
+                            frameborder="0" 
+                            scrolling="no" 
+                            marginheight="0" 
+                            marginwidth="0" 
+                            src="https://www.openstreetmap.org/export/embed.html?bbox=-65.4000%2C-10.8500%2C-65.2500%2C-10.7000&amp;layer=mapnik&amp;marker=-10.7834%2C-65.3355"
+                            style="border: none;">
+                        </iframe>
+                    </div>
+                    
+                    <div class="text-center mt-3">
+                        <a href="https://www.openstreetmap.org/?mlat=-10.7834&amp;mlon=-65.3355#map=12/-10.7834/-65.3355" 
+                           target="_blank" class="btn btn-success btn-ampliar">
+                           <i class="fas fa-external-link-alt me-2"></i>Ver mapa ampliado
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção dos pontos turísticos (mantida como estava) -->
+    <section class="py-5">
+      
+    </section>
+
+      <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Explorando Guajará-Mirim</h5>
+                    <p>Promovendo o turismo sustentável e a conservação ambiental.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p>&copy; 2024 Explorando Guajará-Mirim. Todos os direitos reservados.</p>
+                    <p>Projeto Acadêmico - UNINTER</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
